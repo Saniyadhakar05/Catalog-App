@@ -1,0 +1,84 @@
+{
+    "products":[
+        {
+            "id": 1 ,
+            "name":"Realme C71 Mobile" ,
+            "price": 6999 ,
+            "desc": "realme C17 4G Smartphone 4GB+64GB" ,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRsfj00_jxjB0Wt7iY-X2EwVeEFC7eFl-wHQ&s",
+            "details": "realme C71 Smartphone (64GB/4GB) / realme C71 6GB+128GB / realme C71 4GB+64GB – Realme’s budget-friendly C71 series phones are designed for users who want long battery life, a large display, and reliable everyday performance at an affordable price."
+        },
+        {
+            "id": 2 ,
+            "name":"Oneplus Nord Ce5 5g" ,
+            "price": 26998 ,
+            "desc": "Oneplus Nord Ce5 5G, mediatech density" ,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ghBOqYyyBjzcDGeyBOqX_thaqpAQMOonLQ&s",
+            "details": "The OnePlus Nord CE5 5G is a well-rounded mid-range smartphone that stands out for its huge battery, smooth 120 Hz AMOLED display, capable performance, and modern software features and support. It’s ideal for users who want a future-ready 5G phone that handles daily tasks, gaming, media, and photography comfortably without spending flagship prices."
+        },
+        {
+            "id": 3 ,
+            "name":"Poco M7 5G " ,
+            "price": 11999 ,
+            "desc": "Poco M7 5G, Stalin black 6GB RAM" ,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3-WIDaC4FyhWS30fq_n7gV3ADZs-A9y1UAA&s",
+            "details": "The POCO M7 5G is a budget-friendly 5G smartphone designed for users who want a large display, reliable performance, and long battery life without spending too much. It’s positioned as a value-focused device in the competitive under-₹15,000 segment, offering a mix of modern features and decent hardware for everyday use."
+        },
+        {
+            "id": 4 ,
+            "name":"Redmi A4 5G" ,
+            "price": 7999 ,
+            "desc": "Easily lasts a full day (with moderate usage)" ,
+            "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA3agUX-jsrVyL4_-JOESngaNZNFxvmWzpWg&s",
+            "details": "The Redmi A4 5G is an entry-level 5G smartphone from Xiaomi’s Redmi lineup, aimed at users who want modern 5G connectivity, a big display, and reliable everyday performance without spending much. It combines smooth visuals, long battery life, a capable camera setup, and a premium-looking build in a budget package."
+        },
+        {
+          "id": 5 ,
+            "name":"Vivo Y19e" ,
+            "price": 17999 ,
+            "desc": "The Vivo Y19E is a budget-friendly 4G smartphone" ,
+            "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVIfVYybA-k27LPDXArr9hTJNObWhfekuzCA&s",
+            "details": "The Vivo Y19e is a budget-friendly smartphone from Vivo’s Y-series, designed for everyday use with a focus on long battery life, durability, and a smooth experience — all at an accessible price point in the entry-level segment in India."
+        },
+        {
+            "id": 6 ,
+            "name":"Realme C71 Mobile" ,
+            "price": 6999 ,
+            "desc": "realme C17 4G Smartphone 4GB+64GB" ,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRsfj00_jxjB0Wt7iY-X2EwVeEFC7eFl-wHQ&s",
+            "details": "realme C71 Smartphone (64GB/4GB) / realme C71 6GB+128GB / realme C71 4GB+64GB – Realme’s budget-friendly C71 series phones are designed for users who want long battery life, a large display, and reliable everyday performance at an affordable price."
+        },
+        {
+            "id": 7 ,
+            "name":"Oneplus Nord Ce5 5g" ,
+            "price": 26998 ,
+            "desc": "Oneplus Nord Ce5 5G, mediatech density" ,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ghBOqYyyBjzcDGeyBOqX_thaqpAQMOonLQ&s",
+            "details": "The OnePlus Nord CE5 5G is a well-rounded mid-range smartphone that stands out for its huge battery, smooth 120 Hz AMOLED display, capable performance, and modern software features and support. It’s ideal for users who want a future-ready 5G phone that handles daily tasks, gaming, media, and photography comfortably without spending flagship prices."
+        },
+        {
+            "id": 8 ,
+            "name":"Poco M7 5G " ,
+            "price": 11999 ,
+            "desc": "Poco M7 5G, Stalin black 6GB RAM" ,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3-WIDaC4FyhWS30fq_n7gV3ADZs-A9y1UAA&s",
+            "details": "The POCO M7 5G is a budget-friendly 5G smartphone designed for users who want a large display, reliable performance, and long battery life without spending too much. It’s positioned as a value-focused device in the competitive under-₹15,000 segment, offering a mix of modern features and decent hardware for everyday use."
+        },
+        {
+            "id": 9 ,
+            "name":"Redmi A4 5G" ,
+            "price": 7999 ,
+            "desc": "Easily lasts a full day (with moderate usage)" ,
+            "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA3agUX-jsrVyL4_-JOESngaNZNFxvmWzpWg&s",
+            "details": "The Redmi A4 5G is an entry-level 5G smartphone from Xiaomi’s Redmi lineup, aimed at users who want modern 5G connectivity, a big display, and reliable everyday performance without spending much. It combines smooth visuals, long battery life, a capable camera setup, and a premium-looking build in a budget package."
+        },
+        {
+            "id": 10 ,
+            "name":"Vivo Y19e" ,
+            "price": 17999 ,
+            "desc": "The Vivo Y19E is a budget-friendly 4G smartphone" ,
+            "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVIfVYybA-k27LPDXArr9hTJNObWhfekuzCA&s",
+            "details": "The Vivo Y19e is a budget-friendly smartphone from Vivo’s Y-series, designed for everyday use with a focus on long battery life, durability, and a smooth experience — all at an accessible price point in the entry-level segment in India."
+        }
+    ]
+}
